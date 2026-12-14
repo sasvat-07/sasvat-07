@@ -1,17 +1,17 @@
 # Hi there, I am [**Sasvat S R**](https://github.com/sasvat007)
 
 <p>
-  <img src="https://img.shields.io/github/stars/sasvat007?color=yellow&label=Stars&affiliations=OWNER">
+  <img src="https://img.shields.io/github/stars/sasvat-07?color=yellow&label=Stars&affiliations=OWNER">
   <a href="https://github.com/sasvat007?tab=followers">
-    <img src="https://img.shields.io/github/followers/sasvat007?color=green&label=Followers&labelColor=grey">
+    <img src="https://img.shields.io/github/followers/sasvat-07?color=green&label=Followers&labelColor=grey">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=sasvat007&label=Profile+views">
+  <img src="https://komarev.com/ghpvc/?username=sasvat-07&label=Profile+views">
   <a href="https://wakatime.com/@1b3c1cbc-db71-4f2f-940c-3edadc59d7e5">
     <img src="https://wakatime.com/badge/user/1b3c1cbc-db71-4f2f-940c-3edadc59d7e5.svg">
   </a>
 </p>
 
-- 🔭 Currently working on [Converge](https://github.com/sasvat007/Converge-gdg)
+- 🔭 Currently working on [Converge](https://github.com/sasvat-07/Converge-gdg)
 
 Student at **Shiv Nadar University, Chennai**.
 
