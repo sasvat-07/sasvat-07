@@ -76,5 +76,3 @@ I am a keen tech enthusiast, learning my way through the computer world.
 - Always curious and improving.
 
 ---
-
-*New account, same developer. Building, learning and contributing.*
